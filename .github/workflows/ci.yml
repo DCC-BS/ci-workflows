@@ -61,7 +61,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Setup mise
-        uses: DCC-BS/ci-workflows/actions/setup-mise@1e0e720b0f5ffbd5101f0bfa8e1d0e2996117a45 # v10.0.7
+        uses: DCC-BS/ci-workflows/actions/setup-mise@08621131a25f43a515cf4718f4f8420b3012ba53 # v10.0.8
         with:
           working-directory: ${{ inputs.working-directory }}
 
