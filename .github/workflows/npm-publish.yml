@@ -53,7 +53,7 @@ jobs:
             # Same toolchain as CI and local dev: bun/node come from the repo's mise.toml, so the
             # published build never uses a different ("latest") version than the one that was tested.
             - name: Setup mise
-              uses: DCC-BS/ci-workflows/actions/setup-mise@08621131a25f43a515cf4718f4f8420b3012ba53 # v10.0.8
+              uses: DCC-BS/ci-workflows/actions/setup-mise@734498168d18be2b0c99667aa243faabe6b7f0a5 # v10.0.8
 
             - name: Apply version overrides
               if: ${{ inputs.node_version != '' || inputs.bun_version != '' }}
